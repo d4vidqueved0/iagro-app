@@ -15,8 +15,8 @@ export const DB_NAME = 'roya.db';
 export class SqlCipherUnavailableError extends Error {
   constructor() {
     super(
-      'SQLCipher no está activo (PRAGMA cipher_version vacío). Usa un Development Build ' +
-        '(npx expo run:android); Expo Go no soporta la base cifrada.',
+      'SQLCipher no está activo (PRAGMA cipher_version vacío). Compila e instala el APK ' +
+        '(README, sección 3.4); Expo Go no soporta la base cifrada.',
     );
     this.name = 'SqlCipherUnavailableError';
   }

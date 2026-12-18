@@ -23,7 +23,7 @@ type EnvKey = keyof typeof rawEnv;
 function required(key: EnvKey): string {
   const value = rawEnv[key];
   if (value === undefined || value.trim() === '') {
-    throw new Error(`Falta la variable de entorno ${key}. Revisa mobile/.env (ver .env.example).`);
+    throw new Error(`Falta la variable de entorno ${key}. Revisa mobile/.env.production (ver .env.production.example).`);
   }
   return value.trim();
 }

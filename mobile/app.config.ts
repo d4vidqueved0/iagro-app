@@ -50,7 +50,7 @@ const config: ExpoConfig = {
     ['expo-splash-screen', { backgroundColor: '#F8FAF9' }],
     // Mapa 3D (Fase 7): estilo offline local, sin tiles remotos (CLAUDE.md §5.7).
     '@maplibre/maplibre-react-native',
-    // SQLCipher es obligatorio (CLAUDE.md §5.1). Solo funciona en Development Builds, no en Expo Go.
+    // SQLCipher es obligatorio (CLAUDE.md §5.1). Solo funciona en el APK compilado, no en Expo Go.
     ['expo-sqlite', { useSQLCipher: true }],
     'expo-secure-store',
     // Fotografías con caché controlada (skill agritech-ui-design; CLAUDE.md §5.9).

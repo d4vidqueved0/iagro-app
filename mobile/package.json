@@ -73,9 +73,6 @@
   },
   "scripts": {
     "postinstall": "patch-package",
-    "start": "expo start --dev-client",
-    "android": "expo run:android",
-    "android:release": "expo run:android --variant release",
     "prebuild:android": "expo prebuild -p android --clean",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",

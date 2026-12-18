@@ -37,15 +37,16 @@ App Android (React Native + Expo, SQLite cifrada con SQLCipher)
 |---|---|
 | Node.js | `22.13.x` (ver `.nvmrc`) |
 | Python | `3.12` |
-| JDK | 17 |
-| Android SDK | con `adb` en el `PATH` (Android Studio) |
+| JDK | 17, con `JAVA_HOME` apuntando a su carpeta |
+| Android SDK | el de Android Studio, con `ANDROID_HOME` apuntando a su carpeta (normalmente `%LOCALAPPDATA%\Android\Sdk`) y `adb` en el `PATH` |
+| CMake (Android) | `3.31.6`: Android Studio → *SDK Manager → SDK Tools → Show Package Details* |
 | Docker Desktop | solo para levantar Supabase en local |
 | Google Cloud SDK (`gcloud`) | solo para desplegar el backend en Cloud Run |
 | Cuentas en Render y Hugging Face | solo para desplegar el backend con la opción gratuita |
 | Dispositivo | Android 7.0 o superior (API 24); objetivo de gama de entrada con 4 GB de RAM |
 
-La app usa SQLCipher, por lo que **no funciona en Expo Go**: se ejecuta siempre como
-*Development Build* o como APK.
+La app se ejecuta **únicamente como APK compilado** (sección 3.4): usa módulos nativos que Expo Go
+no incluye.
 
 Los comandos están escritos para PowerShell en Windows y se ejecutan desde la raíz del
 repositorio.
@@ -56,7 +57,12 @@ cd C:\dev\iagro
 ```
 
 > En Windows, clona en una ruta corta (como la del ejemplo): la compilación nativa de Android
-> falla con rutas largas.
+> falla con rutas largas. Activa además las rutas largas de Windows, en PowerShell **como
+> administrador**, y reinicia:
+>
+> ```powershell
+> Set-ItemProperty "HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem" -Name LongPathsEnabled -Value 1
+> ```
 
 ### Dependencias del backend
 
@@ -121,7 +127,8 @@ de ningún proyecto existente.
      Las llaves nuevas `sb_secret_…` no sirven, porque el backend la envía como
      `Authorization: Bearer`.
 
-**Supabase en local (con Docker), para desarrollo:**
+**Supabase en local (con Docker), solo para probar el backend o las migraciones** (el APK necesita el
+proyecto en la nube):
 
 ```powershell
 npx supabase start      # levanta Postgres, Auth, Storage y Studio; imprime la URL y las llaves
@@ -150,18 +157,17 @@ Copy-Item backend\.env.example backend\.env
 | `MODEL_CHECKPOINT_PATH`, `CHECKPOINT_VERSION`, `CHECKPOINT_SHA256` | Ya vienen completas en la plantilla |
 | `MODEL_REQUIRED` | `true` en producción: así la API no arranca sin el modelo |
 
-### 2.3 Variables de la app (`mobile/.env` y `mobile/.env.production`)
+### 2.3 Variables de la app (`mobile/.env.production`)
 
 ```powershell
-Copy-Item mobile\.env.example mobile\.env                         # desarrollo
-Copy-Item mobile\.env.production.example mobile\.env.production   # APK de release
+Copy-Item mobile\.env.production.example mobile\.env.production
 ```
 
 | Variable | Valor |
 |---|---|
 | `EXPO_PUBLIC_SUPABASE_URL` | URL del proyecto Supabase |
 | `EXPO_PUBLIC_SUPABASE_ANON_KEY` | Llave pública (`anon`) |
-| `EXPO_PUBLIC_INFERENCE_API_URL` | URL del backend. En el APK de release debe ser `https` (la de Cloud Run o la de Render) |
+| `EXPO_PUBLIC_INFERENCE_API_URL` | URL del backend. Debe ser `https` (la de Cloud Run o la de Render) |
 | `EXPO_PUBLIC_PERMITIR_RED_LOCAL` | Vacía. Solo para un APK de prueba contra un backend en la red local |
 
 La app y el backend deben apuntar siempre al **mismo** proyecto Supabase. **Nunca subas los
@@ -250,46 +256,43 @@ sin tráfico** y la siguiente petición tarda alrededor de un minuto en desperta
 despierta por adelantado con `GET /health` y espera hasta 90 s cada clasificación, dictamen o
 prescripción, así que el usuario solo ve el mensaje «El servidor se está activando…».
 
-### 3.4 App en desarrollo (teléfono por USB)
+### 3.4 App: compilar e instalar el APK
 
-```powershell
-cd mobile
-npx expo prebuild -p android
-npx expo run:android      # compila e instala el Development Build y abre Metro
-```
+El APK es la **única forma admitida** de ejecutar la app. No uses Expo Go ni `expo start`: les
+faltan módulos nativos (mapa y base de datos cifrada) y la app falla con errores como
+`'MLRNCameraModule' could not be found`.
 
-Con Supabase y el backend en el PC, en `mobile/.env` usa `http://127.0.0.1:54321` y
-`http://localhost:8000`, y redirige los puertos al teléfono (repetirlo cada vez que se
-reconecta):
-
-```powershell
-adb reverse tcp:54321 tcp:54321   # Supabase local
-adb reverse tcp:8000 tcp:8000     # backend local
-```
-
-Para volver a abrir la app después, basta con `npm start`.
-
-### 3.5 APK de release (sin PC ni Metro)
-
-1. Completa `mobile/.env.production` con tu proyecto Supabase y la URL `https` de Cloud Run o de Render.
-   En release, la app rechaza `http`, `localhost` e IP privadas.
-2. Compila con esas variables cargadas en el entorno:
+1. Completa `mobile/.env.production` con tu proyecto Supabase y la URL `https` de Cloud Run o de
+   Render. La app rechaza un backend con `http`, `localhost` o una IP privada.
+2. Compila, en una misma ventana de PowerShell y desde la raíz del repositorio:
 
    ```powershell
    cd mobile
    Get-Content .env.production | Where-Object { $_ -match '^[A-Z_]+=' } | ForEach-Object { $k, $v = $_ -split '=', 2; Set-Item "env:$k" $v }
    $env:NODE_ENV = 'production'
    npx expo prebuild -p android --clean
-   cd android; .\gradlew.bat app:assembleRelease -Pandroid.enableMinifyInReleaseBuilds=false
+   cd android
+   .\gradlew.bat app:assembleRelease -Pandroid.enableMinifyInReleaseBuilds=false
    ```
 
-   El APK queda en `mobile/android/app/build/outputs/apk/release/app-release.apk`. Para
-   instalarlo directo en el teléfono conectado: `npm run android:release`.
+   Debe terminar con `BUILD SUCCESSFUL`. El APK queda en
+   `mobile/android/app/build/outputs/apk/release/app-release.apk`.
+3. Instálalo copiando el archivo al teléfono y abriéndolo, o por USB con la depuración
+   activada (desde `mobile/android`):
+
+   ```powershell
+   adb install -r app\build\outputs\apk\release\app-release.apk
+   ```
+
+   Si había otra versión de IAgro firmada con otra clave, Android rechaza la instalación:
+   desinstálala antes (se borran los datos locales que no se hayan sincronizado).
+
+Las variables quedan grabadas en el APK: si cambias `.env.production`, repite el paso 2.
 
 > El APK se firma con la clave de debug y sirve para pruebas. Para distribuirlo en una tienda
 > hace falta un keystore propio.
 
-### 3.6 Cuentas y roles
+### 3.5 Cuentas y roles
 
 1. Regístrate desde la app: toda cuenta nueva es `agricultor`.
 2. Asigna el primer administrador ejecutando `supabase/snippets/asignar_admin.sql` (cambia el

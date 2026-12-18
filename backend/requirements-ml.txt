@@ -1,0 +1,9 @@
+# Inferencia EfficientNetB0 en CPU (x86_64). Se instala a partir de la Fase 4.
+# Usar SIEMPRE el índice CPU de PyTorch para no arrastrar binarios CUDA al contenedor.
+--index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://pypi.org/simple
+torch==2.9.1
+torchvision==0.24.1
+
+# Decodificación de imágenes para el preprocesamiento
+pillow==13.0.0

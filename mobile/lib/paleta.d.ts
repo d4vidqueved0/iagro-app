@@ -1,0 +1,26 @@
+export declare const paleta: {
+  readonly background: string;
+  readonly foreground: string;
+  readonly card: string;
+  readonly primary: string;
+  readonly primaryForeground: string;
+  readonly muted: string;
+  readonly mutedForeground: string;
+  readonly warning: string;
+  readonly warningForeground: string;
+  readonly warningStrong: string;
+  readonly warningSoft: string;
+  readonly destructive: string;
+  readonly destructiveForeground: string;
+  readonly destructiveSoft: string;
+  readonly success: string;
+  readonly successSoft: string;
+  readonly border: string;
+  readonly input: string;
+  readonly ring: string;
+  readonly titulo: string;
+  readonly seccion: string;
+  readonly cuerpo: string;
+  readonly meta: string;
+  readonly primarySoft: string;
+};

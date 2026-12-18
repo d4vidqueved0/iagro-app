@@ -1,0 +1,13 @@
+# Solo entran a la imagen: requirements*, app/ y weights/
+.venv/
+.env
+.env.*
+!.env.example
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+tests/
+Dockerfile
+.dockerignore
+weights/README.md

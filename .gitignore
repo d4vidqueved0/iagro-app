@@ -1,0 +1,51 @@
+# Secretos y variables de entorno
+.env
+.env.*
+!.env.example
+!.env.production.example
+*.pem
+*.key
+*.keystore
+*.jks
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+*.tsbuildinfo
+
+# Proyectos nativos generados por prebuild (Continuous Native Generation)
+mobile/android/
+mobile/ios/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Checkpoints del modelo: solo se versiona el vigente
+*.pth
+!/backend/weights/efficientnetb0_mejor.pth
+*.pt
+*.onnx
+
+# Supabase CLI
+supabase/.temp/
+supabase/.branches/
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Configuración local de herramientas: fuera de Git
+/CLAUDE.md
+/SPEC.md
+/assets/
+/mobile/.claude/

@@ -1,0 +1,555 @@
+{
+  "version": 1,
+  "productos": [
+    {
+      "id": "aea91096-b3fc-5d26-84cd-d50b0e45d4b5",
+      "numero_registro_sag": "2003",
+      "nombre_comercial": "MANZATE 200",
+      "ingrediente_activo": "Mancozeb 800 g/kg",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "2,5 kg/ha. Desde el encañado, cada 7 a 10 días; máximo 3 aplicaciones por temporada. Terrestre y aérea.",
+      "periodo_carencia_dias": 32,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/Etiqueta_HDS-Manzate-200-12.06.2026.pdf"
+    },
+    {
+      "id": "a7f9d4ad-7273-5a5f-a72e-cd9f5aef2bb6",
+      "numero_registro_sag": "20061",
+      "nombre_comercial": "KEYRA",
+      "ingrediente_activo": "Fenpropimorfo 400 g/L + mefentrifluconazol 150 g/L",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "1,2 L/ha. Preventivo o a los primeros síntomas, desde encañado hasta floración; hasta 2 aplicaciones separadas al menos 30 días; mojamiento 200 L de agua/ha.",
+      "periodo_carencia_dias": 45,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/ETIQUETA---HDS-KEYRA.pdf"
+    },
+    {
+      "id": "2456d767-d635-532c-9ada-f2cd22daf846",
+      "numero_registro_sag": "2020",
+      "nombre_comercial": "TILT 250 EC",
+      "ingrediente_activo": "Propiconazol 250 g/L",
+      "cultivo_autorizado": [
+        "trigo",
+        "trigo candeal",
+        "trigo panadero"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "Solo trigo candeal y trigo panadero: 500 cc/ha. Desde la emergencia del cultivo, en forma preventiva o curativa a los primeros síntomas.",
+      "periodo_carencia_dias": 35,
+      "tiempo_reingreso_horas": 3,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/1-2.%20TILT%20250%20EC_Etiqueta%2010.03.2026_HDS%2010-03-2026.pdf"
+    },
+    {
+      "id": "c6a82ef0-528f-5547-a87a-b37034693d91",
+      "numero_registro_sag": "2039",
+      "nombre_comercial": "MANCOCAPAC",
+      "ingrediente_activo": "Mancozeb 800 g/kg",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "2,5 kg/ha. Desde el encañado, cada 7 a 10 días; máximo 3 aplicaciones por temporada.",
+      "periodo_carencia_dias": 32,
+      "tiempo_reingreso_horas": 6,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/Etiqueta_-HDS-MancoCapac-01.12.pdf"
+    },
+    {
+      "id": "e4d3cf7a-c0de-5ad3-81cb-f64db34702c7",
+      "numero_registro_sag": "2134",
+      "nombre_comercial": "VONDOZEB",
+      "ingrediente_activo": "Mancozeb 800 g/kg",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "2,5 kg/ha. Desde el encañado, cada 7 a 10 días; máximo 3 aplicaciones por temporada.",
+      "periodo_carencia_dias": 32,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/VONDOZEB-V002-OS1-WEB-SAG--10.10.25----HDS.pdf"
+    },
+    {
+      "id": "ceb71a21-bcf7-5c1a-a2c1-a965f2243a27",
+      "numero_registro_sag": "2220",
+      "nombre_comercial": "ALTO 100 SL",
+      "ingrediente_activo": "Ciproconazol 100 g/L",
+      "cultivo_autorizado": [
+        "trigo",
+        "trigo candeal",
+        "trigo panadero"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "Solo trigo candeal y trigo panadero: 0,5–0,6 L/ha. Preventivo o a los primeros síntomas; dosis máxima con alta presión; máximo 3 aplicaciones por temporada.",
+      "periodo_carencia_dias": 42,
+      "tiempo_reingreso_horas": 3,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/alto-100-sl_30.09.20-etiqueta-okf.pdf"
+    },
+    {
+      "id": "9d3413d2-eb6f-5de4-ba91-d93ab7a2181b",
+      "numero_registro_sag": "2273",
+      "nombre_comercial": "VONDOZEB 75 WG",
+      "ingrediente_activo": "Mancozeb 750 g/kg",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "2,0–2,5 kg/ha. Desde el encañado, cada 7 a 10 días; máximo 3 aplicaciones por temporada.",
+      "periodo_carencia_dias": 32,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/VONDOZEB-75-WG-V003-OS1-WEB-SAG--17.1.25----HDS--1-.pdf"
+    },
+    {
+      "id": "ae8b368e-f53b-54d6-9d73-c985c749fc5e",
+      "numero_registro_sag": "2324",
+      "nombre_comercial": "CHLOROTHALONIL 500 SC",
+      "ingrediente_activo": "Clorotalonilo 500 g/L",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "1,8–3,0 L/ha. Una sola aplicación, con hoja bandera visible o con condiciones favorables a la enfermedad.",
+      "periodo_carencia_dias": 37,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/chlorothalonil_500_sc_07-02-2019.pdf"
+    },
+    {
+      "id": "ce956325-e5f5-57f8-9d7e-e8d4b6a87274",
+      "numero_registro_sag": "2330",
+      "nombre_comercial": "PUGIL 50 SC",
+      "ingrediente_activo": "Clorotalonilo 500 g/L",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "1,8–3,0 L/ha. Una aplicación con hoja bandera visible o con condiciones favorables a la enfermedad; máximo 1 aplicación por temporada.",
+      "periodo_carencia_dias": 35,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/20260303%20Etiqueta%20Definitiva%20Modificaci%C3%B3n%20de%20Etiqueta%20y%20HDS%20Pugil%2050%20SC%20%28EN%29.pdf"
+    },
+    {
+      "id": "3b2e072a-53d2-5850-af41-f766e02bd089",
+      "numero_registro_sag": "2426",
+      "nombre_comercial": "ORIUS 25 EW",
+      "ingrediente_activo": "Tebuconazol 250 g/L",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "0,5–0,75 L/ha (preventivo y curativo) o 0,75–1,0 L/ha (erradicante). A los primeros síntomas, repetir a los 15 días; 2 aplicaciones por temporada; mojamiento 600–800 L/ha.",
+      "periodo_carencia_dias": 35,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/Orius%2025%20EW_Ago25-HDS%20fusionado.pdf"
+    },
+    {
+      "id": "c8eed2e7-08a9-5439-b84e-406e139a4c03",
+      "numero_registro_sag": "2445",
+      "nombre_comercial": "ATLAS 25 EW",
+      "ingrediente_activo": "Tebuconazol 250 g/L",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "0,5–0,75 L/ha (preventivo y curativo) o 0,75–1,0 L/ha (erradicante). Con 10 % de pies afectados, de macolla a inicio de exposición de espiga; 2 aplicaciones con 25–30 días de intervalo; 200–400 L/ha.",
+      "periodo_carencia_dias": 45,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/Atlas-25-EW--Ago25-y-HDS-fusionado--1-.pdf"
+    },
+    {
+      "id": "3892f0e0-3a83-5d26-800c-9594d9a0e754",
+      "numero_registro_sag": "2561",
+      "nombre_comercial": "SOPRANO C",
+      "ingrediente_activo": "Carbendazima 125 g/L + epoxiconazol 125 g/L",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "1,0 L/ha. Con 10 % de pies afectados, de macolla a inicio de encañado o al inicio de exposición de espiga; 1 aplicación por temporada; 200–400 L/ha.",
+      "periodo_carencia_dias": 60,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/Soprano%20C%20Etiqueta%20-%20HDS%2020-12-2024.pdf"
+    },
+    {
+      "id": "ba08a48c-f999-5753-a8ae-e3bf3c0dda9f",
+      "numero_registro_sag": "2563",
+      "nombre_comercial": "ARTEA 330 EC",
+      "ingrediente_activo": "Ciproconazol 80 g/L + propiconazol 250 g/L",
+      "cultivo_autorizado": [
+        "trigo",
+        "trigo candeal",
+        "trigo panadero"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "Solo trigo candeal y trigo panadero: 0,4–0,5 L/ha. Preventivo o a los primeros síntomas (máx. 3 % de área foliar atacada); repetir a las 3–5 semanas si persiste la presión; 200–300 L/ha.",
+      "periodo_carencia_dias": 30,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/ARTEA-330-EC_Etiqueta-.pdf"
+    },
+    {
+      "id": "8d0dad05-82d3-57d3-9f2d-c3f2cf42ae57",
+      "numero_registro_sag": "2578",
+      "nombre_comercial": "UNIZEB 80% WP",
+      "ingrediente_activo": "Mancozeb 800 g/kg",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "2,5 kg/ha. Desde el encañado, cada 7 a 10 días; máximo 3 aplicaciones por temporada.",
+      "periodo_carencia_dias": 26,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/UNIZEB%2080%20WP%20V002%20WEB%20SAG%20%2809.06.26%29%20%2B%20HDS%20%281%29.pdf"
+    },
+    {
+      "id": "2288f705-80ce-53cd-972d-93245ea37027",
+      "numero_registro_sag": "2620",
+      "nombre_comercial": "MANCOZEB 80% WP",
+      "ingrediente_activo": "Mancozeb 800 g/kg",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "2,5 kg/ha. Desde el encañado, cada 7 a 10 días; máximo 3 aplicaciones por temporada.",
+      "periodo_carencia_dias": 26,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/Etiqueta_HDS-Mancozeb-80-WP_Sept-2026--1-.pdf"
+    },
+    {
+      "id": "ade898e9-a1b8-513d-9165-df4b5e6beb07",
+      "numero_registro_sag": "2653",
+      "nombre_comercial": "PROSARO 250 EC",
+      "ingrediente_activo": "Protioconazol 125 g/L + tebuconazol 125 g/L",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "0,8 L/ha. Preventivo, de preferencia a inicio de temporada; máximo 2 aplicaciones con 28 días de intervalo; mínimo 200 L de agua/ha (aérea 40–60 L/ha).",
+      "periodo_carencia_dias": 41,
+      "tiempo_reingreso_horas": 2,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/Prosaro-250-EC-etiqueta%2020-06-2022.pdf"
+    },
+    {
+      "id": "1b066919-4617-5ef5-8b3c-82f5fd083b21",
+      "numero_registro_sag": "2704",
+      "nombre_comercial": "TEBUCONAZOLE 25 EW",
+      "ingrediente_activo": "Tebuconazol 250 g/L",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "0,5–0,75 L/ha (preventivo y curativo) o 0,75–1 L/ha (erradicante). Al aparecer los primeros síntomas; 600–800 L de agua/ha.",
+      "periodo_carencia_dias": 40,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/ETIQUETA-HDS-TEBUCONAZOLE-25-EW---2704.pdf"
+    },
+    {
+      "id": "763190c6-2ed0-5ddb-84dd-92075bacb2cb",
+      "numero_registro_sag": "2709",
+      "nombre_comercial": "DIAMANT",
+      "ingrediente_activo": "Epoxiconazol 42,9 g/L + fenpropimorfo 214,3 g/L + piraclostrobina 114,3 g/L",
+      "cultivo_autorizado": [
+        "trigo",
+        "trigo blanco",
+        "trigo candeal"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "Solo trigos blancos y candeales: 1,0–1,5 L/ha. Preventivo, desde fines de macolla o inicio de encañado (hasta plena flor); máximo 2 aplicaciones por temporada; 150–200 L/ha (aérea 30–50 L/ha).",
+      "periodo_carencia_dias": 45,
+      "tiempo_reingreso_horas": 2,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/DIAMANT%20Etiqueta%20y%20HDS%2014-07-2026.pdf"
+    },
+    {
+      "id": "8e377c93-a83e-52bc-8dfa-66c180f1b750",
+      "numero_registro_sag": "2714",
+      "nombre_comercial": "MANZATE WG",
+      "ingrediente_activo": "Mancozeb 750 g/kg",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "2,0–2,5 kg/ha. Desde el encañado, cada 7 a 10 días; máximo 3 aplicaciones por temporada.",
+      "periodo_carencia_dias": 32,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/MANZATE%20WG%20ET%20%2B%20HDS%2018-11-2024.pdf"
+    },
+    {
+      "id": "32ea6827-b9b1-5b9b-ab5c-0cdc90c409a2",
+      "numero_registro_sag": "2748",
+      "nombre_comercial": "AVIATOR XPRO 225 EC",
+      "ingrediente_activo": "Bixafeno 75 g/L + protioconazol 150 g/L",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "0,8 L/ha. Preventivo, de preferencia a inicio de temporada, con 28 días de intervalo; máximo 2 aplicaciones; mínimo 200 L/ha (aérea 40–60 L/ha).",
+      "periodo_carencia_dias": 35,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/SAG_Etiqueta-HDS_Aviator-225-EC_Bayer-S.A.-Ago-2025-.pdf"
+    },
+    {
+      "id": "09d9a77f-0870-540e-b57b-710117d676e9",
+      "numero_registro_sag": "2757",
+      "nombre_comercial": "NABAC 25 WP",
+      "ingrediente_activo": "Triadimefón 250 g/kg",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "500 g/ha. A inicios de síntomas; segunda aplicación a los 7–15 días; máximo 2 aplicaciones por temporada; 150–250 L de agua/ha.",
+      "periodo_carencia_dias": 28,
+      "tiempo_reingreso_horas": 24,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/Nabac-25-Wp-Nutrien.pdf"
+    },
+    {
+      "id": "a2988679-12ba-57ee-b539-285e7cf34bde",
+      "numero_registro_sag": "2797",
+      "nombre_comercial": "FUNGIZEB 800 WP",
+      "ingrediente_activo": "Mancozeb 800 g/kg",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "2,5 kg/ha. Desde el encañado; hasta 3 aplicaciones por temporada con 7–10 días de intervalo.",
+      "periodo_carencia_dias": 28,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/Etiqueta%20%2B%20HDS%20Fungizeb%20800%20WP%202026.pdf"
+    },
+    {
+      "id": "77d22309-791d-5bd7-a099-e34b7d1d84a4",
+      "numero_registro_sag": "2813",
+      "nombre_comercial": "CUSTODIA 320 SC",
+      "ingrediente_activo": "Azoxistrobina 120 g/L + tebuconazol 200 g/L",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "0,8–1,0 L/ha. Al detectarse la infección y con hoja bandera completamente desarrollada; 2 aplicaciones con 30 días de intervalo; 200 L/ha.",
+      "periodo_carencia_dias": 58,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/Custodia%20320%20SC%20mar26%20y%20HDS%20fusionados.pdf"
+    },
+    {
+      "id": "6cbf01c9-c772-5cad-9de7-9dad5c0a7f49",
+      "numero_registro_sag": "2830",
+      "nombre_comercial": "VERTICE 25 EW",
+      "ingrediente_activo": "Tebuconazol 250 g/L",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "0,5–0,75 L/ha (preventivo y curativo) o 0,75–1,0 L/ha (curativo). Al aparecer los primeros síntomas; repetir con 15 días de intervalo.",
+      "periodo_carencia_dias": 35,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/VERTICE-25-EW-etiqueta%2029-06-2021.pdf"
+    },
+    {
+      "id": "50bdecda-411f-5bf6-b45c-8f5e92540b59",
+      "numero_registro_sag": "2851",
+      "nombre_comercial": "ORKESTRA ULTRA",
+      "ingrediente_activo": "Epoxiconazol 50 g/L + fluxapiroxad 50 g/L + piraclostrobina 81 g/L",
+      "cultivo_autorizado": [
+        "trigo",
+        "trigo blanco",
+        "trigo candeal"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "Solo trigo blanco y candeal: 1,0–1,25 L/ha. Preventivo, a fines de macolla o inicio de encañado y/o espiga expuesta; máximo 2 aplicaciones por temporada; 150–200 L/ha (aérea 30–200 L/ha).",
+      "periodo_carencia_dias": 45,
+      "tiempo_reingreso_horas": 4,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/ORKESTRA%20ULTRA%20Etiqueta%20%2B%20HDS%2017-07-2026.pdf"
+    },
+    {
+      "id": "8e20eb6e-a570-5487-8d30-976f77d588e5",
+      "numero_registro_sag": "2878",
+      "nombre_comercial": "ALMAGOR EC",
+      "ingrediente_activo": "Azoxistrobina 56 g/L + procloraz 200 g/L + tebuconazol 100 g/L",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "1,0–1,2 L/ha. Al detectarse la infección y con hoja bandera completamente desarrollada; 2 aplicaciones con 30 días de intervalo; 200–400 L/ha.",
+      "periodo_carencia_dias": 54,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/Etiqueta-Almagor-EC_HDS_Nov_2024%20%281%29.pdf"
+    },
+    {
+      "id": "0bbe59e8-ddc2-565a-be44-74bae1a4807c",
+      "numero_registro_sag": "2883",
+      "nombre_comercial": "EVITO T",
+      "ingrediente_activo": "Fluoxastrobina 125 g/L + tebuconazol 325 g/L",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "500–600 cc/ha. 2 aplicaciones preventivas: a fines de macolla y a inicio de espigadura; 200 L/ha (aérea 40–60 L/ha).",
+      "periodo_carencia_dias": 35,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/EVITO%20T%20Etiqueta%20y%20HDS%2024-09-2026.pdf"
+    },
+    {
+      "id": "85e26560-6b30-51b0-93e2-c32d22d64ef9",
+      "numero_registro_sag": "2927",
+      "nombre_comercial": "TYRONE 250 EC",
+      "ingrediente_activo": "Protioconazol 125 g/L + tebuconazol 125 g/L",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "0,8 L/ha. Preventivo, de preferencia a inicio de temporada; máximo 2 aplicaciones con 28 días de intervalo; mínimo 200 L de agua/ha.",
+      "periodo_carencia_dias": 40,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/Etiqueta%20y%20HDS_Tyrone%C2%AE%20250%20EC_202603.pdf"
+    },
+    {
+      "id": "2dec5c42-73e1-5916-9354-2106969e7262",
+      "numero_registro_sag": "2943",
+      "nombre_comercial": "TYRONE X-TRA 200 SC",
+      "ingrediente_activo": "Azoxistrobina 100 g/L + protioconazol 100 g/L",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "1,0 L/ha. En estado de bota hinchada o al detectar los primeros síntomas.",
+      "periodo_carencia_dias": 40,
+      "tiempo_reingreso_horas": 12,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/Etiqueta%20y%20HDS%20Tyrone%20X-Tra%20200%20SC_202605.pdf"
+    },
+    {
+      "id": "bdf76f58-f63f-55ab-868b-0321fefb1b86",
+      "numero_registro_sag": "2968",
+      "nombre_comercial": "APROACH POWER",
+      "ingrediente_activo": "Picoxistrobina 90 g/L + ciproconazol 40 g/L",
+      "cultivo_autorizado": [
+        "trigo"
+      ],
+      "plaga_objetivo": [
+        "roya amarilla o estriada (Puccinia striiformis)"
+      ],
+      "dosis_etiqueta": "1–1,2 L/ha. Preventivo con la dosis baja; curativo a los primeros síntomas con la dosis alta; máximo 2 aplicaciones por temporada; mínimo 200 L/ha.",
+      "periodo_carencia_dias": 35,
+      "tiempo_reingreso_horas": 24,
+      "estado_vigencia": "vigente",
+      "fecha_actualizacion_fuente": "2026-11-20",
+      "url_etiqueta_oficial": "https://www.sag.gob.cl/sites/default/files/Etiqueta%20y%20HDS_APROACH%20POWER_uso%20SAG_ago%2025.pdf"
+    }
+  ]
+}

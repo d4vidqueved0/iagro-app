@@ -1,0 +1,15 @@
+# Contexto que `gcloud builds submit` sube a Cloud Build. Sin este archivo, gcloud usaría el
+# .gitignore, que excluye *.pth: la imagen quedaría SIN el checkpoint. Espejo de .dockerignore.
+# NUNCA subir .env (contiene la service role key; en Cloud Run va por Secret Manager).
+.gcloudignore
+.venv/
+.env
+.env.*
+!.env.example
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+tests/
+deploy/
+weights/README.md
